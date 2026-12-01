@@ -48,3 +48,13 @@ order["status"] = "DELIVERED"
 for v in order.values():
     print(f"{v}")
 print("Coupon used:", coupon)
+
+tags = ["login", "payment", "login", "api", "payment", "login"]
+counts = {}
+
+for tag in tags:
+    # Look up current count (0 if first time seeing this tag), then add 1
+    counts[tag] = counts.get(tag, 0) + 1
+
+print(counts)   # Output: {'login': 3, 'payment': 2, 'api': 1}
+print(tag)
