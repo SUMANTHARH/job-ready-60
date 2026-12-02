@@ -1,0 +1,8 @@
+{
+  "status": "success",
+  "total_orders": 2,
+  "cities": [
+    "Bengaluru",
+    "Mysuru"
+  ]
+}

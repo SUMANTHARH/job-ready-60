@@ -1,0 +1,2 @@
+Day 3: File handling in python
+Always use utf-8 enconding while reading/writing files
